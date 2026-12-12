@@ -110,9 +110,6 @@ Publish the website in Localhost.
 
 ## OUTPUT:
 
-
-
-
 <img width="1912" height="960" alt="Screenshot 2026-12-08 144050" src="https://github.com/user-attachments/assets/93e6922d-3a70-4168-b477-f5bd32574865" />
 
 ## RESULT:
