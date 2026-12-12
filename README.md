@@ -1,4 +1,4 @@
-# Ex.07 Restaurant Website
+# Ex.05 Restaurant Website
 ## Date:
 
 ## AIM:
@@ -28,10 +28,72 @@ Validate the HTML code.
 Publish the website in the given URL.
 
 ## PROGRAM:
+<header class="site-header">
+    <h1 class="logo">Bella Cucina</h1>
+    <nav>
+        <a href="#menu">Menu</a>
+        <a href="#book">Book a table</a>
+        <a href="#hours">Opening Hours</a>
+    </nav>
+</header>
 
+<section class="hero">
+    <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse et congue massa,
+        eu fringilla mauris. Fusce dapibus vehicula ex at ultrices. Duis at varius ligula.
+        Integer pulvinar tempus quam, et consequat nulla viverra in. Nullam ut tortor magna.
+        Nulla eget placerat leo. Nunc eu finibus magna, sed vulputate magna.
+    </p>
+</section>
+
+<main class="cards">
+
+    <article class="card" id="menu">
+        <h2>Our New Menu</h2>
+        <img src="images/menu.svg" alt="Grilled skewers on a barbecue">
+        <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse et congue massa,
+            eu fringilla mauris. Fusce dapibus vehicula ex at ultrices. Duis at varius ligula.
+            Integer pulvinar tempus quam, et consequat nulla viverra in. Nullam ut tortor magna.
+            Nulla eget placerat leo. Nunc eu finibus magna, sed vulputate magna.
+        </p>
+        <a href="#menu">See our new menu</a>
+    </article>
+
+    <article class="card" id="book">
+        <h2>Book a table</h2>
+        <img src="images/table.svg" alt="Fresh salad on a blue plate">
+        <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse et congue massa,
+            eu fringilla mauris. Fusce dapibus vehicula ex at ultrices. Duis at varius ligula.
+            Integer pulvinar tempus quam, et consequat nulla viverra in. Nullam ut tortor magna.
+            Nulla eget placerat leo. Nunc eu finibus magna, sed vulputate magna.
+        </p>
+        <a href="#book">Book your table now</a>
+    </article>
+
+    <article class="card" id="hours">
+        <h2>Opening Hours</h2>
+        <img src="images/hours.svg" alt="Chef preparing food in the kitchen">
+        <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse et congue massa,
+            eu fringilla mauris. Fusce dapibus vehicula ex at ultrices.
+        </p>
+        <ul class="hours">
+            <li>Mon - Fri: 2pm - 10pm</li>
+            <li>Sat: 2pm - 11pm</li>
+            <li>Sun: 2pm - 9pm</li>
+        </ul>
+    </article>
+
+</main>
+
+<footer class="site-footer">
+    <p>&copy; 2026 Bella Cucina. All rights reserved.</p>
+</footer>
 
 ## OUTPUT:
-
+<img width="1912" height="960" alt="Screenshot 2026-12-08 144050" src="https://github.com/user-attachments/assets/93e6922d-3a70-4168-b477-f5bd32574865" />
 
 ## RESULT:
 The program for designing software company website using HTML and CSS is completed successfully.
